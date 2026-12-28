@@ -1,15 +1,25 @@
-# USB-to-UART Converter PCB
+# USB-to-UART Converter
 
-An electronics hardware design project for a USB-to-UART converter board.
+A CP2102N based USB-to-UART converter designed in Altium Designer for serial communication with embedded systems.
 
-## Project objective
+The project includes the schematic, PCB layout and manufacturing files.
 
-Provide an interface between a USB host and a UART-based embedded system. Typical applications include serial communication, firmware development and debugging.
+## Project Files
 
-## Design files
+- [Altium project](CP2102_USB-TO-UART/CP2102_USB-TO-UART.PrjPcb)
+- [Schematic](CP2102_USB-TO-UART/CP2102N_SCH.SchDoc)
+- [PCB layout](CP2102_USB-TO-UART/CP2102N_PCB.PcbDoc)
+- [Project document](CP2102_USB-TO-UART/CP2102_USB-TO-UART.pdf)
 
-Refer to the repository files for the actual circuit and PCB implementation. Electrical compatibility, supported baud rates and hardware validation are not specified in this overview.
+## Manufacturing Files
 
-## Author
+- [Gerber X2](CP2102_USB-TO-UART/Project%20Outputs%20for%20CP2102_USB-TO-UART/GerberX2)
+- [NC Drill](CP2102_USB-TO-UART/Project%20Outputs%20for%20CP2102_USB-TO-UART/NC%20Drill)
+- [Pick and Place](CP2102_USB-TO-UART/Project%20Outputs%20for%20CP2102_USB-TO-UART/Pick%20Place)
+- [Board stackup report](CP2102_USB-TO-UART/Project%20Outputs%20for%20CP2102_USB-TO-UART/Report%20Board%20Stack)
 
-[Uğur Keleş](https://github.com/uqurkeles) · [Engineering portfolio](https://ugurkeles.vercel.app)
+## Design Status
+
+The saved DRC report dated 8 September 2024 shows zero violations and zero waived violations. Manufacturing files are available, but physical hardware testing is not documented in this repository.
+
+[Design Rule Check Report](CP2102_USB-TO-UART/Project%20Outputs%20for%20CP2102_USB-TO-UART/Design%20Rule%20Check%20-%20CP2102N_PCB.drc)
